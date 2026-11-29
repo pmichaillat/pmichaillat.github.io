@@ -1,18 +1,15 @@
 ---
 title: "Minimalist Hugo Template for Academic Websites" 
-date: 2025-05-11
+date: 2026-11-28
 url: /b/
 aliases: 
     - /d5/
 author: Pascal Michaillat
-description: "This template produces a personal academic website with Hugo. The template has a minimalist design and is hosted on GitHub Pages."
-summary: "This template produces a personal academic website with Hugo. The template has a minimalist design based on the PaperMod theme and is hosted on GitHub Pages." 
+description: "This template produces a personal academic website with Hugo. The website has a minimalist and modular design and hosts research and teaching material."
+summary: "This template produces a personal academic website with Hugo. The website has a minimalist and modular design. It hosts research and teaching material, and comes with social icons, buttons, LaTeX math, an archive, and keyword lists." 
 cover:
     image: /b.png
     alt: "Webpage produced with the template"
-# editPost:
-#     URL: https://github.com/pmichaillat/hugo-website
-#     Text: "GitHub repository"
 showToc: false
 disableAnchoredHeadings: false
 buttons:
@@ -24,7 +21,9 @@ buttons:
 ---
 ---
 
-The template produces a personal website with [Hugo](https://gohugo.io), which is a fast, open-source static website generator. The template is based on [PaperMod](https://github.com/adityatelange/hugo-PaperMod), which is a minimalist, fast, and flexible Hugo theme. The template is hosted on [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages); but it could easily be hosted on other services. The template is tailored to academic websites: it is easy to navigate, it is easy to maintain and expand, it highlights research and teaching materials, and it performs well—it is fast to load, with good SEO and good accessibility, on both [mobile and desktop devices](https://github.com/pmichaillat/hugo-website#performance).
+The template produces a personal website with [Hugo](https://gohugo.io), which is a fast, open-source static website generator. The template is based on [PaperMod](https://github.com/adityatelange/hugo-PaperMod), which is a minimalist, fast, and flexible Hugo theme. The template is hosted on [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages); but it could easily be hosted on other services. 
+
+The template is tailored to academic websites: it is easy to navigate, it is easy to maintain and expand, it highlights research and teaching materials, and it performs well—it is fast to load, with good SEO and good accessibility, on both [mobile and desktop devices](https://github.com/pmichaillat/hugo-website#performance).
 
 ---
 
@@ -54,9 +53,8 @@ The template produces a personal website with [Hugo](https://gohugo.io), which i
 ### On your GitHub account
 
 + The first time that you push your repository to GitHub, you need to allow GitHub Actions and GitHub Pages so the website can be built and deployed to GitHub Pages.
-+ The first step is to ask GitHub to [publish the website](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site#publishing-with-a-custom-github-actions-workflow) with a GitHub Actions workflow.  GitHub offers a ready-made workflow to publish a Hugo website, called `Deploy Hugo site to Pages`. This workflow must be enabled in the [Pages Settings](https://github.com/pmichaillat/hugo-website/settings/pages) of your GitHub repository. You can view the workflow in the `.github/workflows/hugo.yml` file.
-+ Once GitHub Actions are enabled, GitHub will build and publish the website as soon as the repository is updated. 
-+ If you would like to update the GitHub Actions workflow (for instance because it became outdated and fails to deploy the site), you can find the [most recent workflow on GitHub](https://github.com/actions/starter-workflows/blob/main/pages/hugo.yml). You can place this file directly in the `.github/workflows` folder to replace the old `hugo.yml` file.
++ The first step is to ask GitHub to [publish the website](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site#publishing-with-a-custom-github-actions-workflow) with a GitHub Actions workflow.  GitHub offers a ready-made workflow to publish a Hugo website, called `Deploy Hugo site to Pages`. This workflow must be enabled in the Pages Settings of your GitHub repository. You can view the workflow in the `.github/workflows/hugo.yml` file.
++ Once GitHub Actions are enabled, GitHub will build and publish the website as soon as the repository is updated.
 
 ---
 
@@ -83,7 +81,7 @@ Then, the GitHub Actions workflow will build the website with Hugo and deploy it
 
 It usually takes a few minutes for the website to be deployed and go live. Using Hugo, the workflow converts content files into HTML pages, handles static assets, generates URLs and organizes pages, and finally creates a static website. 
 
-The current version of the website is built with Hugo v0.147.2 via GitHub Actions.
+The current version of the website is built with Hugo v0.170.1 via GitHub Actions.
 
 ---
 
@@ -158,7 +156,7 @@ It is possible to add any number of files in the `content` folder. By default, a
 The `static` folder contains the static files (files not processed or rendered by Hugo) for the website. The `static` folder contains a few files used in the homepage:
 
 + `picture.jpeg` - Picture appearing on the homepage.
-+ `cv.pdf` - Curriculum vitae linked to the [CV icon](#social-icons) on the homepage.[^1] 
++ `cv.pdf` - Curriculum vitae linked to the [CV icon](#social-icons) on the homepage. 
 + `favicon.ico`, `favicon-32x32.png`, `favicon-16x16.png`, `apple-touch-icon.png` - Favicon appearing in the menu bar next to the website title, and in the browser next to the URL. It is easy to produce [new favicons](https://favicon.io).
 
 The `static` folder could also include the PDF files and images to which the website links. It could contain:
@@ -168,7 +166,49 @@ The `static` folder could also include the PDF files and images to which the web
 + Lecture notes in PDF format
 + Figures from the papers in PNG format
 
-This is for instance how I organized the static files [on my website](https://github.com/pmichaillat/pmichaillat.github.io). But in the template, to be more flexible and portable, these files are located directly in the folders for the individual pages where they are used: `content/papers/paper1/`, `content/papers/paper2/`, `content/courses/course1/`, and so on.[^2] 
+This is for instance how I organized the static files [on my website](https://github.com/pmichaillat/pmichaillat.github.io). But in the template, to be more flexible and portable, these files are located directly in the folders for the individual pages where they are used: `content/papers/paper1/`, `content/papers/paper2/`, `content/courses/course1/`, and so on. 
+
+---
+
+## Page metadata
+
+The front matter at the top of a content file sets the metadata for that page. The paper and course archetypes include the following fields:
+
++ `title` - Page title, shown as the heading and in lists. Keep it under 70 characters.
++ `date` - Date of the paper or course. Shown under the title, and used to order lists and the archive.
++ `url` - Address of the page. With `url: /paper/`, the page is at `baseURL/paper/`.
++ `aliases` - Old addresses that redirect to this page. See [Redirects](#redirects).
++ `tags` - Keywords for the page. See [Keywords](#keywords).
++ `author` - Authors, shown under the title after the date.
++ `description` - Text for search engines, at most 155 characters. It is not shown on the page. If it is empty, the summary is used instead.
++ `summary` - Text on the card in a list, at most 265 characters.
++ `cover` - Cover image for lists and social media. See [Cover images](#cover-images). With `relative: true`, the image is in the page's folder.
++ `editPost:URL` - Link in the metadata under the title, for instance a DOI or a course playlist.
++ `editPost:Text` - Words of that link. On the papers list only, this text is also shown after the date as the journal or repository name.
++ `buttons` - Buttons at the top of the page. See [Buttons](#buttons).
++ `showToc` - Set to `true` to show a table of contents. The course archetype does this.
++ `disableAnchoredHeadings` - Set to `true` to remove the anchor link on each heading.
+
+---
+
+## Buttons
+
+Buttons on the homepage are set in `config.yml`, under `params:profileMode:buttons`. Each button has a `name` and a `url`.
+
+Buttons on any other page are set in that page's front matter, with the same list. They appear at the top of the page, above the content. The paper archetype includes three of them:
+
+```yml
+buttons:
+    - name: Paper
+      url: paper.pdf
+    - name: Appendix
+      url: appendix.pdf
+    - name: Code & data
+      url: https://github.com/paper_repo
+```
+
+A filename such as `paper.pdf` is a file in that page's folder. A URL that contains `://` opens in a new tab. 
+
 
 ---
 
@@ -188,27 +228,64 @@ The keyword list is generated by default, but it can be customized through the f
 
 ---
 
-## Archive
+## Cover images
 
-The website also features [an archive](https://pascalmichaillat.org/hugo-website/archive/). The archive displays a reverse-chronological list of all papers, books, courses, and data projects. 
+Cover images can be specified for all pages. The cover images appear in lists on the website. They also appear if a link to the page is used on social media. 
 
-If you set the parameter `params:ShowAllPagesInArchive` to `false`, not all the website's pages are showed in the archive. The list of sections displayed in the archive is then controlled by the parameter `params:MainSections` in the `config.yml` file. The current value of that parameter is 
-
-```yml
-params:MainSections: ["books","courses","papers","data"]
-```    
-
-which means that the archive displays all the items from the sections `books`, `courses`, `papers`, and `data`.
-
-The archive is accessible from the homepage. Add the following snippet below `menu:main:` in the `config.yml` file to make the archive available from the menu: 
+Let's look at the page for the first paper on the website, "Unusual Uses For Olive Oil".
+A cover image for the page is specified at the top of the `index.md` file in the `content/papers/paper1/` folder: 
 
 ```yml
-- name: Archive  
-  url: archive/  
-  weight: 7
+cover:
+    image: "paper1.png"
+    alt: "Some Uses For Olive Oil"
+    relative: true
+ ``` 
+
+The cover image is `paper1.png`, found in the same folder as the `index.md` file. The image is in PNG format, which is the recommended format for cover images.
+
+Cover images should be 1280 x 720 pixels. This size ensures that the cover image has a 16:9 aspect ratio (recommended for most social media), have a good resolution, while not being too large (100–300 KB is recommended). The image should also have some white padding around, to prevent important material from being cropped out.
+
+To produce good cover images, [Image Magick](https://imagemagick.org) is a great software. It is free and open source and can be obtained on a Mac with Homebrew: `brew install imagemagick`. Once you have installed Image Magick, you can transform any image in PNG format to a cover image of the appropriate size with some padding:
+
+```console
+magick image.png -resize 1200x675 -gravity center -background white -extent 1280x720 image.png
 ```
 
-The archive is available at `baseURL/archive/`.
+---
+
+## Redirects
+
+It is easy to handle redirects on a Hugo website by using the `aliases` parameter within the page front matter. This feature allows you to define old URLs that should redirect to a new page. This is particularly useful when you change the URL structure or move content around in your website, and you want to ensure that visitors are redirected from the old URLs to the new ones. This ensures that visitors using the old URLs still find the right content.
+
+The template includes an example showing how to set up redirects using the `aliases` parameter. The redirects are set up in the `/courses/course1/index.md` file. In the preamble, the following snippet of code sets up redirects from old PDF files to the current course page:
+
+```yml
+aliases: 
+    - /courses/course2/slides4.pdf
+    - /courses/course2/slides1.pdf
+    - /courses/course2/slides3.pdf
+    - /courses/course2/slides2.pdf
+    - /courses/course2/notes3.pdf
+```
+
+Hugo automatically generates the necessary redirect HTML pages during the build process. These HTML pages are stored in the `public` folder. When a visitor navigates to any of the URLs listed in the aliases (such as `baseURL/courses/course2/slides4.pdf`), they are redirected to the page where the alias is defined (`baseURL/courses/course1/`). 
+
+This method is useful to manage redirects and ensure a seamless user experience when restructuring any part of your website. It is also useful to handle 404 issues since outdated links automatically point to the correct content, preventing users from landing on the [404 error page](https://pascalmichaillat.org/hugo-website/404/).
+
+---
+
+## Typesetting math
+
+It is easy to typeset math on any website page. Simply enter LaTeX commands in the Markdown file, and the commands are rendered with [KaTeX](https://katex.org). For instance:
+
++ `$x\in \mathbb{N}$` gives $x\in \mathbb{N}$
++ `$\xi^\ast = 4 + \max f(x)$` gives $\xi^\ast = 4 + \max f(x)$
++ `$\ln(\theta+\mathcal{Y}) = \int x^2 dx$` gives $\ln(\theta+\mathcal{Y}) = \int x^2dx$. 
+
+It is also possible to display equations on any webpage. For example, `$$\lambda\exp{\frac{\beta}{\alpha^3}} = \max_{t\in\mathbb{R}}(x(t)+z(t)^2)$$` is rendered as:
+
+$$\lambda\exp{\frac{\beta}{\alpha^3}} = \max_{t\in\mathbb{R}}(x(t)+z(t)^2).$$
 
 ---
 
@@ -280,7 +357,7 @@ If you have a Substack account at `https://user.substack.com`, you can link to i
   url: https://user.substack.com
 ```
 
-I you have a Twitter/X account `@user`, you can link to it by adding the following snippet:
+If you have a Twitter/X account `@user`, you can link to it by adding the following snippet:
 
 ```yml
 - name: Twitter
@@ -296,17 +373,27 @@ Finally, if you have a Bluesky account `@user.bsky.social`, you can link to it b
 
 ---
 
-## Typesetting math
+## Archive
 
-It is easy to typeset math on any website page. Simply enter LaTeX commands in the Markdown file, and the commands are rendered with [KaTeX](https://katex.org). For instance:
+The website also features [an archive](https://pascalmichaillat.org/hugo-website/archive/). The archive displays a reverse-chronological list of all papers, books, courses, and data projects. 
 
-+ `$x\in \mathbb{N}$` gives $x\in \mathbb{N}$
-+ `$\xi^\ast = 4 + \max f(x)$` gives $\xi^\ast = 4 + \max f(x)$
-+ `$\ln(\theta+\mathcal{Y}) = \int x^2 dx$` gives $\ln(\theta+\mathcal{Y}) = \int x^2dx$. 
+If you set the parameter `params:ShowAllPagesInArchive` to `false`, not all the website's pages are showed in the archive. The list of sections displayed in the archive is then controlled by the parameter `params:MainSections` in the `config.yml` file. The current value of that parameter is 
 
-It is also possible to display equations on any webpage. For example, `$$\lambda\exp{\frac{\beta}{\alpha^3}} = \max_{t\in\mathbb{R}}(x(t)+z(t)^2)$$` is rendered as:
+```yml
+params:MainSections: ["books","courses","papers","data"]
+```    
 
-$$\lambda\exp{\frac{\beta}{\alpha^3}} = \max_{t\in\mathbb{R}}(x(t)+z(t)^2).$$
+which means that the archive displays all the items from the sections `books`, `courses`, `papers`, and `data`.
+
+The archive is accessible from the homepage. Add the following snippet below `menu:main:` in the `config.yml` file to make the archive available from the menu: 
+
+```yml
+- name: Archive  
+  url: archive/  
+  weight: 7
+```
+
+The archive is available at `baseURL/archive/`.
 
 ---
 
@@ -325,50 +412,9 @@ The two shades of blue are specified by their hex code. Enter [other hex codes](
 
 ---
 
-## Cover images
+## Footer
 
-Cover images can be specified for all pages. The cover images appear in lists on the website. They also appear if a link to the page is used on social media. 
-
-Let's look at the page for the first paper on the website, "Unusual Uses For Olive Oil".
-A cover image for the page is specified at the top of the `index.md` file in the `content/papers/paper1/` folder: 
-
-```yml
-cover:
-    image: "paper1.png"
-    alt: "Some Uses For Olive Oil"
-    relative: true
- ``` 
-
-The cover image is `paper1.png`, found in the same folder as the `index.md` file. The image is in PNG format, which is the recommended format for cover images.
-
-Cover images should be 1280 x 720 pixels. This size ensures that the cover image has a 16:9 aspect ratio (recommended for most social media), have a good resolution, while not being too large (100–300 KB is recommended). The image should also have some white padding around, to prevent important material from being cropped out.
-
-To produce good cover images, [Image Magick](https://imagemagick.org) is a great software. It is free and open source and can be obtained on a Mac with Homebrew: `brew install imagemagick`. Once you have installed Image Magick, you can transform any image in PNG format to a cover image of the appropriate size with some padding:
-
-```console
-magick image.png -resize 1200x675 -gravity center -background white -extent 1280x720 image.png
-```
-
----
-
-## Redirects
-
-It is easy to handle redirects on a Hugo website by using the `aliases` parameter within the page front matter. This feature allows you to define old URLs that should redirect to a new page. This is particularly useful when you change the URL structure or move content around in your website, and you want to ensure that visitors are redirected from the old URLs to the new ones. This ensures that visitors using the old URLs still find the right content.
-
-The template includes an example showing how to set up redirects using the `aliases` parameter. The redirects are set up in the `/courses/course1/index.md` file. In the preamble, the following snippet of code sets up redirects from old PDF files to the current course page:
-
-```yml
-aliases: 
-    - /courses/course2/slides4.pdf
-    - /courses/course2/slides1.pdf
-    - /courses/course2/slides3.pdf
-    - /courses/course2/slides2.pdf
-    - /courses/course2/notes3.pdf
-```
-
-Hugo automatically generates the necessary redirect HTML pages during the build process. These HTML pages are stored in the `public` folder. When a visitor navigates to any of the URLs listed in the aliases (such as `baseURL/courses/course2/slides4.pdf`), they are redirected to the page where the alias is defined (`baseURL/courses/course1/`). 
-
-This method is useful to manage redirects and ensure a seamless user experience when restructuring any part of your website. It is also useful to handle 404 issues since outdated links automatically point to the correct content, preventing users from landing on the [404 error page](https://pascalmichaillat.org/hugo-website/404/).
+The website has a footer, which contains a copyright notice and a credit line, "Made with hugo & hugo-website". The footer can be customized by modifying the file `layouts/partials/footer.html`. It is possible to hide the footer by setting the parameter `hideFooter` to `true` in the `config.yml` file. 
 
 --- 
 
@@ -381,11 +427,6 @@ During development, it is possible to test your website on mobile devices—to c
 + On your phone's browser, go to `http://192.168.1.50:1313`.
 + This gives a true mobile rendering and is useful for final testing. As you modify the website source code on your computer, the modified website appears on your phone.
 
----
-
-## Footer
-
-The website has a footer, which contains a copyright notice and a "Powered by" notice. The footer can be customized by modifying the file `layouts/partials/footer.html`. It is possible to hide the footer by setting the parameter `hideFooter` to `true` in the `config.yml` file. 
 
 ---
 
@@ -443,6 +484,7 @@ hugo new content/papers/my-new-research-material.md --kind paper
 
 Hugo will generate a new content file called `my-new-research-material.md` and place it in the folder `content/papers/`, where all the papers are stored. Furthermore, Hugo will use the archetype `paper.md`.
 
+
 ---
 
 ## Public folder
@@ -455,7 +497,7 @@ The `public` folder is not sent to the GitHub repository because it is not neede
 
 ## Domain name
 
-It is easy to use a custom domain name for the website. For instance, the domain name `https://pascalmichaillat.org/` is registered with [Squarespace](https://domains.squarespace.com). Once you have registered a domain, you need to [link it](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/about-custom-domains-and-github-pages) to your website. Make sure that the `baseURL` parameter in `config.yml` reflects the custom domain name. Make sure that the [Pages setting](https://github.com/pmichaillat/hugo-website/settings/pages) on GitHub also includes the domain name.
+It is easy to use a custom domain name for the website. For instance, the domain name `https://pascalmichaillat.org/` is registered with [Squarespace](https://domains.squarespace.com). Once you have registered a domain, you need to [link it](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/about-custom-domains-and-github-pages) to your website. Make sure that the `baseURL` parameter in `config.yml` reflects the custom domain name. Make sure that the Pages setting on GitHub also includes the domain name.
 
 ---
 
@@ -465,13 +507,12 @@ This template is designed for researchers at all levels, including students, pos
 
 ### Job-market status
 
-To announce your job-market status, you can modify the subtitle on the landing page. You could for instance add 
+To announce your job-market status, you can modify the subtitle on the landing page. You could for instance add to the text under `params:profileMode:subtitle` in the `config.yml` file:
 
 ```markdown
 **In 2024/2025, I will be on the academic job market.**
 ```
 
-to the text under `params:profileMode:subtitle` in the `config.yml` file.
 
 You could also add more information, such as who your references are, how to contact them, which job-market meetings you will attend, and so on.
 
