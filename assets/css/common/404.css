@@ -16,6 +16,6 @@
 
 .not-found h1 {
     font-size: 1.8rem;
-    font-weight: var(--title-bold);
+    font-weight: var(--semibold);
     line-height: var(--line-height);
 }

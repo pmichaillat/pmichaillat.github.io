@@ -101,7 +101,7 @@
 .post-content h4 {
     font-size: var(--meta-size);
     color: var(--secondary);
-    font-weight: 550;
+    font-weight: var(--semibold);
 }
 
 .post-content h5 {
