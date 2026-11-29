@@ -105,7 +105,7 @@
 }
 
 .post-content h5 {
-    font-size: 0.9rem;    
+    font-size: 0.85rem;    
     font-weight: var(--semibold);
     text-transform: uppercase;
     color: var(--secondary);
