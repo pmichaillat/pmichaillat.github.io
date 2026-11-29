@@ -12,9 +12,6 @@ summary: "This template produces an academic paper with LaTeX. The template foll
 cover:
     image: /a.png
     alt: "Paper page produced with the template"
-# editPost:
-#     URL: https://github.com/pmichaillat/latex-paper
-#     Text: "GitHub repository"
 showToc: false
 disableAnchoredHeadings: false
 buttons:

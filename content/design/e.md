@@ -10,9 +10,6 @@ summary: "These commands simplify mathematical writing with LaTeX while automati
 cover:
     image: /e.png
     alt: "Mathematical expressions produced with the commands"
-# editPost:
-#     URL: https://github.com/pmichaillat/latex-math
-#     Text: "GitHub repository"
 showToc: false
 disableAnchoredHeadings: false
 buttons:

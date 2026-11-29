@@ -11,9 +11,6 @@ summary: "This template produces an academic presentation with LaTeX and the Bea
 cover:
     image: /c.png
     alt: "Presentation slide produced with the template"
-# editPost:
-#     URL: https://github.com/pmichaillat/latex-presentation
-#     Text: "GitHub repository"
 showToc: false
 disableAnchoredHeadings: false
 buttons:

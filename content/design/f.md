@@ -6,7 +6,7 @@ aliases:
     - /f1.pdf
 author: Pascal Michaillat
 description: "This template produces an academic CV with LaTeX. The template follows typographical best practices and has a minimalist design."
-summary: "This template produces an academic CV with LaTeX. The template follows typographical best practices and has a minimalist design. Also available is a variant of the template that produces a one-page CV." 
+summary: "This template produces an academic CV with LaTeX. The template follows typographical best practices and has a minimalist design. A one-page variant of the template is provided." 
 cover:
     image: /f.png
     alt: "CV produced with the template"

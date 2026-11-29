@@ -8,9 +8,6 @@ summary: "This template produces an academic book with LaTeX. The template follo
 cover:
     image: /g.png
     alt: "Book page produced with the template"
-# editPost:
-#     URL: https://github.com/pmichaillat/latex-book
-#     Text: "GitHub repository"
 showToc: false
 disableAnchoredHeadings: false
 buttons:
@@ -18,6 +15,7 @@ buttons:
       url: https://github.com/pmichaillat/latex-book
     - name: Preview
       url: /g.pdf
+
 ---
 ---
 
@@ -27,19 +25,19 @@ The template produces an academic book with [LaTeX](https://www.latex-project.or
 
 ## Main features
 
-- The font for text, roman math, and numbers is Source Serif Pro.
-- The font for Greek and calligraphic math is Euler.
-- The font for blackboard bold is Fourier.
-- The font for mathematical symbols is MnSymbol.
-- The font for monospaced text is Source Code Pro.
-- No colors are used in the text (only black) to reduce distraction and so the book prints well.
-- Margins, spacing, and font size are set for comfortable reading.
-- Headings and captions are designed so the book is easy to scan.
-- Formatting is specified for parts, chapters, sections, subsections, and run-in paragraphs.
-- Formatting is specified for theorems, propositions, lemmas, definitions, assumptions, corollaries, remarks, and proofs.
-- Formatting is specified for figures and tables.
-- Formatting is specified for appendices, bibliography, and index.
-- All labels are set to make cross-referencing easy.
++ The font for text, roman math, and numbers is Source Serif Pro.
++ The font for Greek and calligraphic math is Euler.
++ The font for blackboard bold is Fourier.
++ The font for mathematical symbols is MnSymbol.
++ The font for monospaced text is Source Code Pro.
++ No colors are used in the text (only black) to reduce distraction and so the book prints well.
++ Margins, spacing, and font size are set for comfortable reading.
++ Headings and captions are designed so the book is easy to scan.
++ Formatting is specified for parts, chapters, sections, subsections, and run-in paragraphs.
++ Formatting is specified for theorems, propositions, lemmas, definitions, assumptions, corollaries, remarks, and proofs.
++ Formatting is specified for figures and tables.
++ Formatting is specified for appendices, bibliography, and index.
++ All labels are set to make cross-referencing easy.
 
 ---
 

@@ -6,7 +6,7 @@ aliases:
     - /d5/
 author: Pascal Michaillat
 description: "This template produces a personal academic website with Hugo. The website has a minimalist and modular design and hosts research and teaching material."
-summary: "This template produces a personal academic website with Hugo. The website has a minimalist and modular design. It hosts research and teaching material, and comes with social icons, buttons, LaTeX math, an archive, and keyword lists." 
+summary: "This template produces a personal academic website with Hugo. The website has a minimalist and modular design. It is hosted on GitHub Pages by default. It comes with  paper and course pages, LaTeX integration, academic icons, an archive, and keyword lists." 
 cover:
     image: /b.png
     alt: "Webpage produced with the template"
