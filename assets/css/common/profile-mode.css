@@ -47,7 +47,7 @@
     border: 1px solid var(--border);    
 }
 
-/* Buttons */
+/* Profile buttons */
 
 .buttons {
     flex-wrap: wrap;
@@ -71,10 +71,10 @@
     border: 1px solid var(--purple);
 }
 
-/* Buttons on single pages */
+/* Paper buttons */
 
 .page-buttons {
-    font-size: var(--entry-size);
+    font-size: var(--meta-size);
 }
 
 .page-buttons .button {
