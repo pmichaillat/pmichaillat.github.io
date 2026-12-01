@@ -2,9 +2,9 @@
 name: Fetch data and update dashboard
 
 on:
-  # Run everyday at 14:30 GMT
+  # Run everyday at 16:00 GMT
   schedule:
-    - cron: '30 14 * * *'
+    - cron: '00 16 * * *'
 
   # Permission to run this workflow manually from the Actions tab  
   workflow_dispatch:
