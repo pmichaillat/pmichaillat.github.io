@@ -1,6 +1,6 @@
 ---
 title: "Minimalist LaTeX Template for Academic Books" 
-date: 2026-06-15
+date: 2026-12-02
 url: /g/
 author: Pascal Michaillat
 description: "This template produces an academic book with LaTeX. The template follows typographical best practices and has a minimalist design."
@@ -32,11 +32,11 @@ The template produces an academic book with [LaTeX](https://www.latex-project.or
 + The font for monospaced text is Source Code Pro.
 + No colors are used in the text (only black) to reduce distraction and so the book prints well.
 + Margins, spacing, and font size are set for comfortable reading.
-+ Headings and captions are designed so the book is easy to scan.
-+ Formatting is specified for parts, chapters, sections, subsections, and run-in paragraphs.
++ Formatting is specified for front matter: epigraph and table of content.
++ Formatting is specified for back matter: bibliography and index.
++ Formatting is specified for parts, chapters, appendices, sections, subsections, and run-in paragraphs.
 + Formatting is specified for theorems, propositions, lemmas, definitions, assumptions, corollaries, remarks, and proofs.
 + Formatting is specified for figures and tables.
-+ Formatting is specified for appendices, bibliography, and index.
 + All labels are set to make cross-referencing easy.
 
 ---
@@ -47,7 +47,7 @@ The font determines the appearance and readability of the entire book, so choosi
 
 Source Serif Pro is a serif font—a typical choice for long-form writing such as books. Source Serif Pro is not part of typical LaTeX book templates (unlike Times New Roman or Palatino), so it has a new, fresh feel. And since Source Serif Pro was designed in the last decade, it also has a modern feel.
 
-Moreover, the Source Pro family includes a nice monospaced font: [Source Code Pro](https://mirrors.rit.edu/CTAN/fonts/sourcecodepro/doc/sourcecodepro.pdf). The template uses Source Code Pro as monospaced font—giving the monospaced text and regular text a similar look. The monospaced font is used in particular to typeset URLs and code fragments.
+Moreover, the Source Pro family includes a nice monospaced font: [Source Code Pro](https://mirrors.rit.edu/CTAN/fonts/sourcecodepro/doc/sourcecodepro.pdf). The template uses Source Code Pro as the monospaced font—giving the monospaced text and regular text a similar look. The monospaced font is used in particular to typeset URLs and code fragments.
 
 ---
 
@@ -67,7 +67,7 @@ The template uses the [Euler font](https://ctan.math.utah.edu/ctan/tex-archive/f
 
 ### Blackboard-bold letters
 
-The template uses the [Fourier font](https://mirror.mwt.me/ctan/macros/latex/contrib/mathalpha/doc/mathalpha-doc.pdf) as blackboard-bold font. It is cleaner than the default blackboard-bold font as it does not have serif. And it is slightly thicker than the default font so it matches the thickness of the Source Serif Pro and Euler letters. The blackboard-bold letters are produced with the `\mathbb{}` command. 
+The template uses the [Fourier font](https://mirror.mwt.me/ctan/macros/latex/contrib/mathalpha/doc/mathalpha-doc.pdf) as the blackboard-bold font. It is cleaner than the default blackboard-bold font as it has no serifs. And it is slightly thicker than the default font so it matches the thickness of the Source Serif Pro and Euler letters. The blackboard-bold letters are produced with the `\mathbb{}` command. 
 
 ### Bold characters
 
@@ -87,7 +87,7 @@ The font size used throughout the book is 11pt, as [recommended by Butterick](ht
 
 ## Line spacing
 
-The line spacing is 150% of the point size. This is in line with [Butterick's advice](https://practicaltypography.com/line-spacing.html). Such spacing avoids that the text is too cramped or too spread out, and makes reading comfortable over long stretches of text.
+The line spacing is 150% of the point size. This is in line with [Butterick's advice](https://practicaltypography.com/line-spacing.html). Such spacing keeps the text from looking cramped or spread out, and makes reading comfortable over long stretches of text.
 
 ---
 
@@ -99,7 +99,7 @@ The left and right margins are 1.3 inches. With such margins, there are always 8
 
 ## Color scheme
 
-[As Butterick says](https://practicaltypography.com/color.html), colors, especially bright ones, are distracting. Furthermore, many colors are hard to read once they are printed in black and white. To avoid these issues, the template only uses the color black for text. In particular hyperlinks—to parts, chapters, sections, references, equations, figures, tables, and so on—are not colored. The typical, bright boxes surrounding hyperlinks in LaTeX should be avoided as they are distracting without adding any information. At this point everyone knows that LaTeX documents include such hyperlinks.
+[As Butterick says](https://practicaltypography.com/color.html), colors, especially bright ones, are distracting. Furthermore, many colors are hard to read once they are printed in black and white. To avoid these issues, the template only uses the color black for text. In particular, hyperlinks—to parts, chapters, sections, references, equations, figures, tables, and so on—are not colored. The typical, bright boxes surrounding hyperlinks in LaTeX should be avoided as they are distracting without adding any information. At this point everyone knows that LaTeX documents include such hyperlinks.
 
 ---
 
@@ -109,7 +109,7 @@ The template's title page contains the required information for a research monog
 
 The title is bold, centered, and with a large font size (30pt). The subtitle (if any) appears below the title, bold and centered, with a slightly smaller font size (20pt). Authors and date are centered and with the same font size as the subtitle (20pt). Everything is laid out with ample vertical white space so the title page feels clean.
 
-All these elements are controlled from the preamble of `book.tex`:
+All these elements are set in `book.tex`, after `\begin{document}` and before the title page:
 
 ```latex
 \title{Book Title}
@@ -127,30 +127,30 @@ The template is based on LaTeX's standard `book` class and organizes content int
 ### Front matter
 
 - Introductory command: `\frontmatter`
-- Page numbers: lowercase Roman (i, ii, iii, and so on)
-- Chapter numbers: typically unnumbered
-- Typical content: title page, copyright, dedication, foreword, preface, table of contents, list of figures and tables
+- Pages: lowercase Roman numbers
+- Chapters: typically unnumbered
+- Typical content:  epigraph, table of contents, preface
 
 ### Main matter
 
 - Introductory command: `\mainmatter`
-- Page numbers: Arabic, and the counter is reset so the body starts at page 1
-- Chapters: numbered (chapter 1, chapter 2, and so on)
-- Typical content: the actual book—the core chapters.
+- Pages: Arabic numbers; numbering is reset so the body starts at page 1
+- Chapters: Arabic numbers
+- Typical content: core book chapters.
 
 ### Appendix
 
 - Introductory command: `\appendix`
-- Page numbers: Usually continues Arabic numbering from the main text
-- Chapters: lettered (appendix A, appendix B, and so on)
+- Pages: Arabic numbers; numbering continues from the main text
+- Chapters: Capital letters
 - Typical content: appendix chapters
 
 ### Back matter
 
 - Introductory command: `\backmatter`
-- Page numbers: Usually continues Arabic numbering from the main text and appendix
-- Chapters: unnumbered again (like front matter)
-- Typical content: bibliography, acknowledgments, index, sometimes list of abbreviations
+- Page numbers: Arabic numbers; numbering continues from the appendix
+- Chapters: unnumbered again
+- Typical content: bibliography, acknowledgments, index
 
 ### Book skeleton
 
@@ -162,6 +162,9 @@ The skeleton of a typical book looks like this:
 \maketitle
 \end{titlepage}
 \frontmatter
+\begin{frontpage}
+The epigraph goes here.
+\end{frontpage}
 \tableofcontents
 \chapter{Preface}
 \input{preface}
@@ -190,6 +193,23 @@ The skeleton of a typical book looks like this:
 
 ---
 
+## Epigraph
+
+The epigraph, when there is one, comes immediately after `\frontmatter` and before the table of contents. It occupies a page of its own. That page has no number and no running head. The attribution is typically placed at the end of the quotation, flush right.
+
+```latex
+\begin{frontpage}
+The epigraph goes here.
+\begin{flushright}
+Epigraph author, \textit{Epigraph source}
+\end{flushright}
+\end{frontpage}
+```
+
+The `frontpage` environment can be used to insert other pages in the front matter, such as a dedication. All `frontpage` pages come blank, and the text start at the first quarter of the page.
+
+---
+
 ## Table of contents
 
 The table of contents is produced with the standard `\tableofcontents` command. Its appearance is customized so that:
@@ -214,7 +234,7 @@ The template's headings follow [Butterick's advice](https://practicaltypography.
 - Subsection headings use 11pt bold type. The heading is simply preceded by the subsection number, `X.Y.Z.`.
 - Paragraph headings are run-in, in italic, so they are noticeable but not too prominent.
 
-These headings are produced with the usual commands: `\part{}`, `\chapter{}`, `\section{}`, `\subsection{}`, and `\paragraph{}`. The template does not tailor formatting for subsubsections and smaller headings. Such small headings signal that the book's organization is quite messy: I think that they should be avoided.
+These headings are produced with the usual commands: `\part{}`, `\chapter{}`, `\section{}`, `\subsection{}`, and `\paragraph{}`. The template does not tailor formatting for subsubsections and smaller headings. Such small headings signal that the book's organization is quite messy, so they should be avoided.
 
 All counters—for equations, figures, tables, theorems, and so on—automatically pick up the chapter number. For instance, in chapter 2: equation (2.1), figure 2.2, table 2.3, or theorem 2.1. All counters restart in each chapter. Footnote numbers also restart in each chapter.
 
@@ -257,11 +277,13 @@ The template comes with the following predefined environments:
 
 ## Figures
 
-The template is configured so that figures typically appear at the top of the page where they are first mentioned. The template uses black-and-white figures for consistency with the text and for print. Figure panels are centered by default. The figure label is in small caps—just like the chapter and result labels. The figure caption is placed below the figure.
+Figures should be placed at the top of the page where they are first mentioned, with the `[t]` specifier. Figures that require an entire page use the `[p` classifier.
+
+The template uses black-and-white figures for consistency with the text and for print. Figure panels are centered by default. The figure label is in small caps—just like the chapter and result labels. The figure caption is placed below the figure.
 
 The figure environment is set up so it is easy to reference a figure (figure 1.1) or directly a panel in a figure (figure 1.1A). With the code below, a specific panel in a figure can be referenced with `figure \ref{f:panel1}`, which produces figure 1.1A, and the entire figure can be referenced with `figure \ref{f:figure2}`, which produces figure 1.1.
 
-With the command `\note{Text}`, it is easy to enter a note below the figure caption with details about the figure and sources. The note's font size is 9pt, just like footnotes. An optional label can also be added before the note text, using `\note[Note]{Text}` or `\note{[Source]Text}`.
+With the command `\note{Text}`, it is easy to enter a note below the figure caption with details about the figure and sources. The note's font size is 9pt, just like footnotes. An optional label can also be added before the note text, using `\note[Source]{Text}`.
 
 The code for a figure with one large panel is the following:
 
@@ -288,7 +310,9 @@ The code for a figure with two panels is the following:
 
 ## Tables
 
-Tables are sized and spaced for a book page. They should be placed at the top of the page where they are first mentioned—not in the middle of the page. Tables are centered by default. The table label is in small caps—just like the figure label. The table caption is placed above the table, as usual. Top and bottom table lines are thicker to clearly demarcate the table. The text in the table has a font size of 9pt, just like footnotes, as is typical. The text is spaced vertically to be easily readable.
+Tables are sized and spaced for a book page. They should be placed at the top of the page where they are first mentioned—not in the middle of the page—using again the `[t]` specifier. 
+
+Tables are centered by default. The table label is in small caps—just like the figure label. The table caption is placed above the table, as usual. Top and bottom table lines are thicker to clearly demarcate the table. The text in the table has a font size of 9pt, just like footnotes, as is typical. The text is spaced vertically to be easily readable.
 
 The command `\note{Text}` can also be used to enter a note below the table, to provide details about the table and sources.
 
@@ -317,7 +341,7 @@ Line 4: & J & M & N  & K  \\
 
 ## Lists
 
-Itemized and numbered lists are customized to fit well with the surrounding text. The text after the items is aligned with indented text (the start of a paragraph). All items (bullet points and numbers) are gray so as not to be too prominent. Spacing is slightly more than line spacing so the different items are clearly visible.
+Itemized and numbered lists are customized to fit well with the surrounding text. The text after the items is aligned with indented text (the start of a paragraph). Bullets and numbers are set in the upright text font. Spacing is slightly more than line spacing so the different items are clearly visible.
 
 ---
 
@@ -346,7 +370,7 @@ The references are formatted according to the guidelines from the [Chicago Manua
 
 ## Index
 
-The template includes an index built with the `imakeidx` package. Index entries are created with the `\index{entry}` command. In the index, each entry is set in lowercase using the text font. 
+The template includes an index built with the `imakeidx` package. Index entries are created with the `\index{entry}` command. Write the entry in lowercase. It is printed as written, in the text font. 
 
 The index is printed with `\printindex` in the back matter, at the end of the book. The index entry appears automatically in the table of contents.
 
