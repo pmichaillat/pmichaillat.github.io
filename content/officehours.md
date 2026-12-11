@@ -8,7 +8,7 @@ hidemeta: true
 
 ---
 
-##### Fall 2026 schedule
+##### Winter 2026 schedule
 
 + Wednesday, 2:30pm–4:30pm
 + [Room 437, Engineering 2 building](/location/)
