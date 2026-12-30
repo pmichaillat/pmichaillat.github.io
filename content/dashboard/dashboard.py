@@ -27,7 +27,7 @@ os.makedirs(OUTPUT_DIR_ABSOLUTE, exist_ok=True)
 UPDATED_PATH = os.path.join(OUTPUT_DIR_ABSOLUTE, "updated.txt")
 
 # Set shared x-axis start date
-DASHBOARD_X_MIN = pd.Timestamp("2006-01-01")
+DASHBOARD_X_MIN = pd.Timestamp("2005-01-01")
 
 # Snapshot published chart and CSV files so the update date changes only with real output changes
 def dashboard_output_snapshot():
