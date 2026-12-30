@@ -8,20 +8,15 @@ hidemeta: true
 
 ---
 
-##### Office address
+##### Mailing address
 
-Room 437 (4th floor)  
-Engineering 2 Building  
-UC Santa Cruz
++ Economics Department, UCSC, 1156 High Street, Santa Cruz, CA 95064
 
 ---
 
-##### Mailing address
+##### Office address
 
-Economics Department  
-UC Santa Cruz  
-1156 High Street  
-Santa Cruz, CA 95064
++ Room 437, Engineering 2 Building
 
 ---
 
