@@ -65,13 +65,13 @@ Modern business-cycle models—both the Real Business-Cycle model and the New Ke
 
 ###### Lecture videos
 
-1. [Organization of scientific knowledge in paradigms](https://youtu.be/WGt5IvzOuq4) ([notes](/w1.pdf))
-2. [Cycling through paradigms](https://youtu.be/XwbfQCP19FI) ([notes](/w2.pdf))
-3. [Qualities of a good paradigm](https://youtu.be/gOyFG3P4guI) ([notes](/w3.pdf))
-4. [Structure of business-cycle models](https://youtu.be/vKkOfizjTDs) ([notes](/w4.pdf))
-5. [Paradigms of business-cycle research](https://youtu.be/n3pL1x1WeKo) ([notes](/w5.pdf))
-6. [From the Keynesians to the New Keynesians](https://youtu.be/QPsk72gfJEs) ([notes](/w6.pdf))
-7. [Absence of slack in modern business-cycle models](https://youtu.be/H2LHQ2i_Rq4) ([notes](/w7.pdf))
+1. [Organization of scientific knowledge in paradigms](https://youtu.be/WGt5IvzOuq4)
+2. [Cycling through paradigms](https://youtu.be/XwbfQCP19FI)
+3. [Qualities of a good paradigm](https://youtu.be/gOyFG3P4guI)
+4. [Structure of business-cycle models](https://youtu.be/vKkOfizjTDs)
+5. [Paradigms of business-cycle research](https://youtu.be/n3pL1x1WeKo)
+6. [From the Keynesians to the New Keynesians](https://youtu.be/QPsk72gfJEs)
+7. [Absence of slack in modern business-cycle models](https://youtu.be/H2LHQ2i_Rq4)
 
 ###### Main readings
 
@@ -96,18 +96,18 @@ The business-cycle model developed in this course differs from canonical busines
 
 ###### Lecture videos
 
-8. [Prevalence of unemployed workers](https://youtu.be/92N9qJiZy90) ([notes](/w8.pdf))
-9. [Other forms of labor market slack](https://youtu.be/iqMgHZ16swE) ([notes](/w9.pdf))
-10. [Prevalence of idle capacity](https://youtu.be/peuyBojA5OA) ([notes](/w10.pdf))
-11. [Other forms of product market slack](https://youtu.be/Wa24RSkd6sY) ([notes](/w11.pdf))
-12. [Prevalence of vacant jobs](https://youtu.be/_nu3aic-gU0) ([notes](/w12.pdf))
-13. [Prevalence of unfulfilled consumption](https://youtu.be/otS3oCVhUA0) ([notes](/w13.pdf))
-14. [Matching function and matching market](https://youtu.be/hsgUCKrg8cM) ([notes](/w14.pdf))
-15. [Properties of the matching function](https://youtu.be/wMB2j7DBjcQ) ([notes](/w15.pdf))
-16. [Market tightness and trading probabilities](https://youtu.be/N1xqGh8TekQ) ([notes](/w16.pdf))
-17. [Urn-ball matching function](https://youtu.be/QiNjwU4En4M) ([notes](/w17.pdf))
-18. [Cobb-Douglas matching function](https://youtu.be/PpxJLT5C0AM) ([notes](/w18.pdf))
-19. [Constant-elasticity-of-substitution matching function](https://youtu.be/owkllOidnYk) ([notes](/w19.pdf))
+8. [Prevalence of unemployed workers](https://youtu.be/92N9qJiZy90)
+9. [Other forms of labor market slack](https://youtu.be/iqMgHZ16swE)
+10. [Prevalence of idle capacity](https://youtu.be/peuyBojA5OA)
+11. [Other forms of product market slack](https://youtu.be/Wa24RSkd6sY)
+12. [Prevalence of vacant jobs](https://youtu.be/_nu3aic-gU0)
+13. [Prevalence of unfulfilled consumption](https://youtu.be/otS3oCVhUA0)
+14. [Matching function and matching market](https://youtu.be/hsgUCKrg8cM)
+15. [Properties of the matching function](https://youtu.be/wMB2j7DBjcQ)
+16. [Market tightness and trading probabilities](https://youtu.be/N1xqGh8TekQ)
+17. [Urn-ball matching function](https://youtu.be/QiNjwU4En4M)
+18. [Cobb-Douglas matching function](https://youtu.be/PpxJLT5C0AM)
+19. [Constant-elasticity-of-substitution matching function](https://youtu.be/owkllOidnYk)
 
 ###### Main readings
 
@@ -129,27 +129,27 @@ This section develops a basic matching model of the economy. The model is static
 
 ###### Lecture videos
 
-20. [Structure of the basic model](https://youtu.be/X_mwtm3inEw) ([notes](/w20.pdf))
-21. [Household's production function](https://youtu.be/cFdwOwY2l-A) ([notes](/w21.pdf))
-22. [Product market and market tightness](https://youtu.be/ZgYtFURIu4A) ([notes](/w22.pdf))
-23. [Idle capacity](https://youtu.be/6j2Debc6LcI) ([notes](/w23.pdf))
-24. [Matching cost](https://youtu.be/34fej6iE-28) ([notes](/w24.pdf))
-25. [Matching wedge](https://youtu.be/xFnDfK2CpVM) ([notes](/w25.pdf))
-26. [Household's utility function](https://youtu.be/mp0GJL2nGGQ) ([notes](/w26.pdf))
-27. [Household's budget constraint](https://youtu.be/4AAd95han6A) ([notes](/w27.pdf))
-28. [Definition and properties of the household's problem](https://youtu.be/5CCUu20BoOQ) ([notes](/w28.pdf))
-29. [Solving the household's problem](https://youtu.be/oIRFkZNeIN8) ([notes](/w29.pdf))
-30. [Computing the aggregate demand curve](https://youtu.be/H4oKIvo1b1M) ([notes](/w30.pdf))
-31. [Properties of the aggregate demand curve](https://youtu.be/JLQsM8CPSA8) ([notes](/w31.pdf))
-32. [Computing the aggregate supply curve](https://youtu.be/_cXe5y6m1Qg) ([notes](/w32.pdf))
-33. [Properties of the aggregate supply curve](https://youtu.be/YeLXySTOWsI) ([notes](/w33.pdf))
-34. [Price norm](https://youtu.be/med1hnsYsiY) ([notes](/w34.pdf))
-35. [Individual and bilateral surpluses from trade](https://youtu.be/NU4r8fyesoQ)  ([notes](/w35.pdf))
-36. [Bilateral inefficiencies in Keynesian and New Keynesian models](https://youtu.be/9v68COWQFMw) ([notes](/w36.pdf))
-37. [Bilateral efficiency for any price norm](https://youtu.be/2L1c1lJrT_E) ([notes](/w37.pdf))
-38. [Structure of the solution of the model](https://youtu.be/p4ldadd1bOw) ([notes](/w38.pdf))
-39. [Strategy to solve the model](https://youtu.be/IMONJ_mv_Bw) ([notes](/w39.pdf))
-40. [Computing market tightness from the AD and AS curves](https://youtu.be/MxkBYjLrnvo) ([notes](/w40.pdf))
+20. [Structure of the basic model](https://youtu.be/X_mwtm3inEw)
+21. [Household's production function](https://youtu.be/cFdwOwY2l-A)
+22. [Product market and market tightness](https://youtu.be/ZgYtFURIu4A)
+23. [Idle capacity](https://youtu.be/6j2Debc6LcI)
+24. [Matching cost](https://youtu.be/34fej6iE-28)
+25. [Matching wedge](https://youtu.be/xFnDfK2CpVM)
+26. [Household's utility function](https://youtu.be/mp0GJL2nGGQ)
+27. [Household's budget constraint](https://youtu.be/4AAd95han6A)
+28. [Definition and properties of the household's problem](https://youtu.be/5CCUu20BoOQ)
+29. [Solving the household's problem](https://youtu.be/oIRFkZNeIN8)
+30. [Computing the aggregate demand curve](https://youtu.be/H4oKIvo1b1M)
+31. [Properties of the aggregate demand curve](https://youtu.be/JLQsM8CPSA8)
+32. [Computing the aggregate supply curve](https://youtu.be/_cXe5y6m1Qg)
+33. [Properties of the aggregate supply curve](https://youtu.be/YeLXySTOWsI)
+34. [Price norm](https://youtu.be/med1hnsYsiY)
+35. [Individual and bilateral surpluses from trade](https://youtu.be/NU4r8fyesoQ)
+36. [Bilateral inefficiencies in Keynesian and New Keynesian models](https://youtu.be/9v68COWQFMw)
+37. [Bilateral efficiency for any price norm](https://youtu.be/2L1c1lJrT_E)
+38. [Structure of the solution of the model](https://youtu.be/p4ldadd1bOw)
+39. [Strategy to solve the model](https://youtu.be/IMONJ_mv_Bw)
+40. [Computing market tightness from the AD and AS curves](https://youtu.be/MxkBYjLrnvo)
 
 ###### Main readings
 
@@ -171,17 +171,17 @@ This section introduces income and wealth inequality in the matching model. We c
 
 ###### Lecture videos
 
-41. [Prevalence of income and wealth inequality](https://youtu.be/_3da_3GHphw) ([notes](/w41.pdf))
-42. [Modeling income and wealth inequality](https://youtu.be/DTrkh3zMiVc) ([notes](/w42.pdf))
-43. [Matching in the heterogeneous-agent model](https://youtu.be/js1PQ23Kc_A) ([notes](/w43.pdf))
-44. [Consumption and saving in the heterogeneous-agent model](https://youtu.be/kVtBZFvbgCM) ([notes](/w44.pdf))
-45. [Unequal consumption and savings in the heterogeneous-agent model](https://youtu.be/4EU-dPaZ3O4) ([notes](/w45.pdf))
-46. [Slack-dependent marginal propensity to spend](https://youtu.be/m94VvReliZo) ([notes](/w46.pdf))
-47. [Aggregate supply in the heterogeneous-agent model](https://youtu.be/6f8046-D_t8) ([notes](/w47.pdf))
-48. [Aggregate demand in the heterogeneous-agent model](https://youtu.be/nl1G2ZzrJq0) ([notes](/w48.pdf))
-49. [Solving the heterogeneous-agent model](https://youtu.be/oWqIIFdax5o) ([notes](/w49.pdf))
-50. [How much rationality does the model assume?](https://youtu.be/7UOmjdj04h8) ([notes](/w50.pdf))
-51. [How can a statistical agency predict tightness?](https://youtu.be/2VR6BtXVPCU) ([notes](/w51.pdf))
+41. [Prevalence of income and wealth inequality](https://youtu.be/_3da_3GHphw)
+42. [Modeling income and wealth inequality](https://youtu.be/DTrkh3zMiVc)
+43. [Matching in the heterogeneous-agent model](https://youtu.be/js1PQ23Kc_A)
+44. [Consumption and saving in the heterogeneous-agent model](https://youtu.be/kVtBZFvbgCM)
+45. [Unequal consumption and savings in the heterogeneous-agent model](https://youtu.be/4EU-dPaZ3O4)
+46. [Slack-dependent marginal propensity to spend](https://youtu.be/m94VvReliZo)
+47. [Aggregate supply in the heterogeneous-agent model](https://youtu.be/6f8046-D_t8)
+48. [Aggregate demand in the heterogeneous-agent model](https://youtu.be/nl1G2ZzrJq0)
+49. [Solving the heterogeneous-agent model](https://youtu.be/oWqIIFdax5o)
+50. [How much rationality does the model assume?](https://youtu.be/7UOmjdj04h8)
+51. [How can a statistical agency predict tightness?](https://youtu.be/2VR6BtXVPCU)
 
 ###### Main reading
 
@@ -199,14 +199,14 @@ This section provides additional discussions of the solution concept used in the
 
 ###### Lecture videos
 
-52. [General structure of the model solution](https://youtu.be/SxaIF-91gMM) ([notes](/w52.pdf))
-53. [Graphical representation of the model solution](https://youtu.be/mS-HNnnQQ9E) ([notes](/w53.pdf))
-54. [Deviation from the model solution](https://youtu.be/146QqLMBoAU) ([notes](/w54.pdf))
-55. [Recasting the model in terms of visits](https://youtu.be/_aX8RAchmpg) ([notes](/w55.pdf))
-56. [Defining the model solution in terms of visits](https://youtu.be/itme4SrnWes) ([notes](/w56.pdf))
-57. [Solving the model in terms of visits](https://youtu.be/zur4UtRfC9Y) ([notes](/w57.pdf))
-58. [Solution of the model in a special case with no matching cost](https://youtu.be/KEsI8-W85-0) ([notes](/w58.pdf))
-59. [Convergence to the model solution](https://youtu.be/UuLcmi4JJR4) ([notes](/w59.pdf))
+52. [General structure of the model solution](https://youtu.be/SxaIF-91gMM)
+53. [Graphical representation of the model solution](https://youtu.be/mS-HNnnQQ9E)
+54. [Deviation from the model solution](https://youtu.be/146QqLMBoAU)
+55. [Recasting the model in terms of visits](https://youtu.be/_aX8RAchmpg)
+56. [Defining the model solution in terms of visits](https://youtu.be/itme4SrnWes)
+57. [Solving the model in terms of visits](https://youtu.be/zur4UtRfC9Y)
+58. [Solution of the model in a special case with no matching cost](https://youtu.be/KEsI8-W85-0)
+59. [Convergence to the model solution](https://youtu.be/UuLcmi4JJR4)
 
 ###### Main reading
 
@@ -226,19 +226,19 @@ This section reviews evidence from microdata and ethnographic surveys. The evide
 
 ###### Lecture videos
 
-60. [Setting prices under bilateral monopoly](https://youtu.be/H3PSRBiDa6Q) ([notes](/w60.pdf))
-61. [Why are prices not restricted to a narrow price band](https://youtu.be/FAA0qttuooo) ([notes](/w61.pdf))
-62. [Frequency of price changes](https://youtu.be/8JqiDdgv_UM) ([notes](/w62.pdf))
-63. [Prevalence of rigid prices](https://youtu.be/0GFZWrGp3vM) ([notes](/w63.pdf))
-64. [Frequency of wage changes](https://youtu.be/3t7PgMK_juI) ([notes](/w64.pdf))
-65. [Frequency of wage changes for new hires](https://youtu.be/ysxnO5qnCTk) ([notes](/w65.pdf))
-66. [Prevalence of wage rigidity](https://youtu.be/oyr9rKZUTDM) ([notes](/w66.pdf))
-67. [Model solution with fixed prices](https://youtu.be/fgi3QQ0y_mQ) ([notes](/w67.pdf))
-68. [Comparative statics with fixed prices](https://youtu.be/Gad72kjPdzY) ([notes](/w68.pdf))
-69. [Bargaining over prices](https://youtu.be/iRq1ccqUuKw) ([notes](/w69.pdf))
-70. [Model solution with bargained prices](https://youtu.be/az19PMTtXDw) ([notes](/w70.pdf))
-71. [Comparative statics with bargained prices](https://youtu.be/0N72fBK9xOs) ([notes](/w71.pdf))
-72. [Model with rigid prices](https://youtu.be/1hVSy1aVRqI) ([notes](/w72.pdf))
+60. [Setting prices under bilateral monopoly](https://youtu.be/H3PSRBiDa6Q)
+61. [Why are prices not restricted to a narrow price band](https://youtu.be/FAA0qttuooo)
+62. [Frequency of price changes](https://youtu.be/8JqiDdgv_UM)
+63. [Prevalence of rigid prices](https://youtu.be/0GFZWrGp3vM)
+64. [Frequency of wage changes](https://youtu.be/3t7PgMK_juI)
+65. [Frequency of wage changes for new hires](https://youtu.be/ysxnO5qnCTk)
+66. [Prevalence of wage rigidity](https://youtu.be/oyr9rKZUTDM)
+67. [Model solution with fixed prices](https://youtu.be/fgi3QQ0y_mQ)
+68. [Comparative statics with fixed prices](https://youtu.be/Gad72kjPdzY)
+69. [Bargaining over prices](https://youtu.be/iRq1ccqUuKw)
+70. [Model solution with bargained prices](https://youtu.be/az19PMTtXDw)
+71. [Comparative statics with bargained prices](https://youtu.be/0N72fBK9xOs)
+72. [Model with rigid prices](https://youtu.be/1hVSy1aVRqI)
 
 ###### Main readings
 
@@ -267,21 +267,21 @@ Moreover, the comovements between output, employment, product-market tightness, 
 
 ###### Lecture videos
 
-73. [Structure of the two-market model](https://youtu.be/Qsj70i4hBvM) ([notes](/w73.pdf))
-74. [Matching on the labor and product markets](https://youtu.be/0KM6lxcTaIM) ([notes](/w74.pdf))
-75. [Pricing on the labor and product markets](https://youtu.be/VtLOruORsXk) ([notes](/w75.pdf))
-76. [Firm's recruiting process](https://youtu.be/tMaXl9RFrdQ) ([notes](/w76.pdf))
-77. [Firm's production function](https://youtu.be/cAx-gYzRhmA) ([notes](/w77.pdf))
-78. [Firm's problem](https://youtu.be/0BgbgNzSVK0) ([notes](/w78.pdf))
-79. [Labor demand and labor supply curves](https://youtu.be/oSYmHwBCUJY) ([notes](/w79.pdf))
-80. [Aggregate demand and aggregate supply curves](https://youtu.be/OEDa_wTs8tc) ([notes](/w80.pdf))
-81. [Structure of the solution of the two-market model](https://youtu.be/T3YGjzKXhJQ) ([notes](/w81.pdf))
-82. [Graphical representation of the solution of the two-market model](https://youtu.be/GBfdwB_PLq0) ([notes](/w82.pdf))
-83. [Keynesian, classical, and frictional unemployment](https://youtu.be/-wsPVoiBznw) ([notes](/w83.pdf))
-84. [Solving the two-market model](https://youtu.be/hweFAQc_WBw) ([notes](/w84.pdf))
-85. [Aggregate demand shocks with fixed prices](https://youtu.be/4_lAQSe1U0w) ([notes](/w85.pdf))
-86. [Technology shocks with fixed prices](https://youtu.be/99wZ1rP1dtU) ([notes](/w86.pdf))
-87. [Labor supply shocks with fixed prices](https://youtu.be/kJdKTTrMzec) ([notes](/w87.pdf))
+73. [Structure of the two-market model](https://youtu.be/Qsj70i4hBvM)
+74. [Matching on the labor and product markets](https://youtu.be/0KM6lxcTaIM)
+75. [Pricing on the labor and product markets](https://youtu.be/VtLOruORsXk)
+76. [Firm's recruiting process](https://youtu.be/tMaXl9RFrdQ)
+77. [Firm's production function](https://youtu.be/cAx-gYzRhmA)
+78. [Firm's problem](https://youtu.be/0BgbgNzSVK0)
+79. [Labor demand and labor supply curves](https://youtu.be/oSYmHwBCUJY)
+80. [Aggregate demand and aggregate supply curves](https://youtu.be/OEDa_wTs8tc)
+81. [Structure of the solution of the two-market model](https://youtu.be/T3YGjzKXhJQ)
+82. [Graphical representation of the solution of the two-market model](https://youtu.be/GBfdwB_PLq0)
+83. [Keynesian, classical, and frictional unemployment](https://youtu.be/-wsPVoiBznw)
+84. [Solving the two-market model](https://youtu.be/hweFAQc_WBw)
+85. [Aggregate demand shocks with fixed prices](https://youtu.be/4_lAQSe1U0w)
+86. [Technology shocks with fixed prices](https://youtu.be/99wZ1rP1dtU)
+87. [Labor supply shocks with fixed prices](https://youtu.be/kJdKTTrMzec)
 
 ###### Main readings
 
@@ -305,21 +305,21 @@ An advantage of moving to a dynamic environment is that interest rates appear in
 
 ###### Lecture videos
 
-88. [Structure of the dynamic model](https://youtu.be/Ciggdid1IBI) ([notes](/w88.pdf))
-89. [Matching with long-term employment relationships](https://youtu.be/smkAjMrwSvY) ([notes](/w89.pdf))
-90. [Law of motion of unemployment](https://youtu.be/yhX1czvV1gA) ([notes](/w90.pdf))
-91. [Convergence to the Beveridge curve](https://youtu.be/3KonEe0vYxo) ([notes](/w91.pdf))
-92. [Aggregate supply curve in the dynamic model](https://youtu.be/KqVeP8F9MWo) ([notes](/w92.pdf))
-93. [Recruiting wedge](https://youtu.be/92yFKR4y4KM) ([notes](/w93.pdf))
-94. [Household's utility function](https://youtu.be/bmWTykrV9g0) ([notes](/w94.pdf))
-95. [Household's budget constraint](https://youtu.be/1eGDdNclLxg) ([notes](/w95.pdf))
-96. [Household's problem](https://youtu.be/SAc49X_sfM8) ([notes](/w96.pdf))
-97. [Price norm and monetary policy](https://youtu.be/6HzhBeF_Tgc) ([notes](/w97.pdf))
-98. [Dynamics of the model](https://youtu.be/TGV3IrkXJOE) ([notes](/w98.pdf))
-99. [Aggregate demand curve and solution of the dynamic model](https://youtu.be/x_h0gBT4PkE) ([notes](/w99.pdf))
-100. [Aggregate demand shocks with fixed inflation](https://youtu.be/9kPPbM9BBlU) ([notes](/w100.pdf))
-101. [Aggregate supply shocks with fixed inflation](https://youtu.be/KgBsAo17RRk) ([notes](/w101.pdf))
-102. [Effects of monetary policy and soft landing](https://youtu.be/2-1NJOdVRww) ([notes](/w102.pdf))
+88. [Structure of the dynamic model](https://youtu.be/Ciggdid1IBI)
+89. [Matching with long-term employment relationships](https://youtu.be/smkAjMrwSvY)
+90. [Law of motion of unemployment](https://youtu.be/yhX1czvV1gA)
+91. [Convergence to the Beveridge curve](https://youtu.be/3KonEe0vYxo)
+92. [Aggregate supply curve in the dynamic model](https://youtu.be/KqVeP8F9MWo)
+93. [Recruiting wedge](https://youtu.be/92yFKR4y4KM)
+94. [Household's utility function](https://youtu.be/bmWTykrV9g0)
+95. [Household's budget constraint](https://youtu.be/1eGDdNclLxg)
+96. [Household's problem](https://youtu.be/SAc49X_sfM8)
+97. [Price norm and monetary policy](https://youtu.be/6HzhBeF_Tgc)
+98. [Dynamics of the model](https://youtu.be/TGV3IrkXJOE)
+99. [Aggregate demand curve and solution of the dynamic model](https://youtu.be/x_h0gBT4PkE)
+100. [Aggregate demand shocks with fixed inflation](https://youtu.be/9kPPbM9BBlU)
+101. [Aggregate supply shocks with fixed inflation](https://youtu.be/KgBsAo17RRk)
+102. [Effects of monetary policy and soft landing](https://youtu.be/2-1NJOdVRww)
 
 ###### Main readings
 
@@ -345,14 +345,14 @@ Finally, the section applies the formula to the US economy. In general the US ec
 
 ###### Lecture videos
 
-103. [Introduction to social welfare and efficiency](https://youtu.be/FNwGCXM6sLg) ([notes](/w103.pdf))
-104. [Introduction to the efficient unemployment rate](https://youtu.be/i8AxuDtFuik) ([notes](/w104.pdf))
-105. [Introduction to sufficient statistics](https://youtu.be/NSh1amPVlEg) ([notes](/w105.pdf))
-106. [A Beveridgean framework for welfare analysis](https://youtu.be/gw0L9c-fQHE) ([notes](/w106.pdf))
-107. [Formula for efficient unemployment: $u^\ast = \sqrt{uv}$](https://youtu.be/x6mabdWH_aI) ([notes](/w107.pdf))
-108. [Comparing unemployment and vacancies to assess efficiency](https://youtu.be/txv73GYGXSQ) ([notes](/w108.pdf))
-109. [Inefficiency of the US economy](https://youtu.be/PMDDwzsL9bI) ([notes](/w109.pdf))
-110. [Efficient unemployment rate in the United States](https://youtu.be/MD5AxKHw_48) ([notes](/w110.pdf))
+103. [Introduction to social welfare and efficiency](https://youtu.be/FNwGCXM6sLg)
+104. [Introduction to the efficient unemployment rate](https://youtu.be/i8AxuDtFuik)
+105. [Introduction to sufficient statistics](https://youtu.be/NSh1amPVlEg)
+106. [A Beveridgean framework for welfare analysis](https://youtu.be/gw0L9c-fQHE)
+107. [Formula for efficient unemployment: $u^\ast = \sqrt{uv}$](https://youtu.be/x6mabdWH_aI)
+108. [Comparing unemployment and vacancies to assess efficiency](https://youtu.be/txv73GYGXSQ)
+109. [Inefficiency of the US economy](https://youtu.be/PMDDwzsL9bI)
+110. [Efficient unemployment rate in the United States](https://youtu.be/MD5AxKHw_48)
 
 ###### Main readings
 
@@ -378,14 +378,14 @@ In fact, given such optimality criterion, we can develop a simple formula for op
 
 ###### Lecture videos
 
-111. [Divine Beveridge-Wicksell framework](https://youtu.be/-OoNXAMXwTE) ([notes](/w111.pdf))
-112. [Sufficient-statistic formula for optimal monetary policy](https://youtu.be/qWEY4x3RfEU) ([notes](/w112.pdf))
-113. [Estimates of the monetary multiplier](https://youtu.be/FQ_RoSTinrs) ([notes](/w113.pdf))
-114. [Optimal response to unemployment fluctuations](https://youtu.be/4RD4SBFVbuM) ([notes](/w114.pdf))
-115. [Evaluating the behavior of the Federal Reserve](https://youtu.be/1uYkKLXRCIg) ([notes](/w115.pdf))
-116. [Monetary policy in the dynamic model](https://youtu.be/GiF2eEhcc8Y) ([notes](/w116.pdf))
-117. [Beveridge curve in the dynamic model](https://youtu.be/-w2UqzyGU2Q) ([notes](/w117.pdf))
-118. [Replacing monetary policy by a wealth tax at the ZLB](https://youtu.be/jyCR7uto6XE) ([notes](/w118.pdf))
+111. [Divine Beveridge-Wicksell framework](https://youtu.be/-OoNXAMXwTE)
+112. [Sufficient-statistic formula for optimal monetary policy](https://youtu.be/qWEY4x3RfEU)
+113. [Estimates of the monetary multiplier](https://youtu.be/FQ_RoSTinrs)
+114. [Optimal response to unemployment fluctuations](https://youtu.be/4RD4SBFVbuM)
+115. [Evaluating the behavior of the Federal Reserve](https://youtu.be/1uYkKLXRCIg)
+116. [Monetary policy in the dynamic model](https://youtu.be/GiF2eEhcc8Y)
+117. [Beveridge curve in the dynamic model](https://youtu.be/-w2UqzyGU2Q)
+118. [Replacing monetary policy by a wealth tax at the ZLB](https://youtu.be/jyCR7uto6XE)
 
 ###### Main readings
 
@@ -409,20 +409,20 @@ This section studies how fiscal policy should be adjusted when unemployment is i
 
 ###### Lecture videos
 
-119. [When should fiscal policy be used for stabilization?](https://youtu.be/pIS8-mXG1oY) ([notes](/w119.pdf))
-120. [Beveridge-Samuelson framework](https://youtu.be/OsQ5JiBE918) ([notes](/w120.pdf))
-121. [Labor force with public and private employment](https://youtu.be/FUaeNM8_fxs) ([notes](/w121.pdf))
-122. [Marginal rate of substitution between public and private goods](https://youtu.be/EyJfQofw-MU) ([notes](/w122.pdf))
-123. [Elasticity of substitution between public and private goods](https://youtu.be/5tzmSFF2Hwo) ([notes](/w123.pdf))
-124. [Unemployment multiplier](https://youtu.be/kDZ65v3ZNjc) ([notes](/w124.pdf))
-125. [Effects of government spending on welfare](https://youtu.be/KICCZt65si0) ([notes](/w125.pdf))
-126. [Optimal government spending](https://youtu.be/Q0y2EtgTpXM) ([notes](/w126.pdf))
-127. [Samuelson rule](https://youtu.be/0ZO87WsOYrY) ([notes](/w127.pdf))
-128. [Stabilization term](https://youtu.be/X3IcDWoXh50) ([notes](/w128.pdf))
-129. [Optimal deviation from the Samuelson rule](https://youtu.be/F1rlbUFGL20) ([notes](/w129.pdf))
-130. [Sufficient-statistic formula for optimal stimulus spending](https://youtu.be/mbaWDVl3A10) ([notes](/w130.pdf))
-131. [Properties of optimal stimulus spending](https://youtu.be/e7TKoZOplb4) ([notes](/w131.pdf))
-132. [Stabilization achieved by optimal stimulus spending](https://youtu.be/xjHVrx7jfdY) ([notes](/w132.pdf))
+119. [When should fiscal policy be used for stabilization?](https://youtu.be/pIS8-mXG1oY)
+120. [Beveridge-Samuelson framework](https://youtu.be/OsQ5JiBE918)
+121. [Labor force with public and private employment](https://youtu.be/FUaeNM8_fxs)
+122. [Marginal rate of substitution between public and private goods](https://youtu.be/EyJfQofw-MU)
+123. [Elasticity of substitution between public and private goods](https://youtu.be/5tzmSFF2Hwo)
+124. [Unemployment multiplier](https://youtu.be/kDZ65v3ZNjc)
+125. [Effects of government spending on welfare](https://youtu.be/KICCZt65si0)
+126. [Optimal government spending](https://youtu.be/Q0y2EtgTpXM)
+127. [Samuelson rule](https://youtu.be/0ZO87WsOYrY)
+128. [Stabilization term](https://youtu.be/X3IcDWoXh50)
+129. [Optimal deviation from the Samuelson rule](https://youtu.be/F1rlbUFGL20)
+130. [Sufficient-statistic formula for optimal stimulus spending](https://youtu.be/mbaWDVl3A10)
+131. [Properties of optimal stimulus spending](https://youtu.be/e7TKoZOplb4)
+132. [Stabilization achieved by optimal stimulus spending](https://youtu.be/xjHVrx7jfdY)
 
 ###### Main readings
 

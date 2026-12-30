@@ -46,9 +46,9 @@ The model is helpful to design policies to tackle unemployment effectively. Firs
 
 ---
 
-## Labor market facts and matching function
+## Labor market facts
 
-This section reviews basic facts about the labor market and unemployment in the United States. It then introduces the matching function—the main tool that we will use to model the labor market and unemployment. The matching function summarizes the complex process through which workers searching for jobs and firms searching for employees meet each other.
+This section reviews basic facts about the labor market and unemployment in the United States.
 
 ###### Lecture videos
 
@@ -59,19 +59,8 @@ This section reviews basic facts about the labor market and unemployment in the 
 7. [Job-finding rate](https://youtu.be/-lQgphuuk0E)
 8. [Vacancy-filling rate](https://youtu.be/t58mkFJ2Zlo)
 9. [Job-separation rate](https://youtu.be/obBHjQ8qHD4)
-10. [Matching function](https://youtu.be/sPZ8x6kYiQo)
-11. [Labor market tightness](https://youtu.be/TQ_fAN7rd6Q)
-
-###### Lecture notes
-
-+ [Labor market facts and matching function](/v14.pdf)
 
 ###### Main readings
-
-+ [Petrongolo and Pissarides (2001)](https://doi.org/10.1257/jel.39.2.390) – This survey reviews the theoretical foundations of the matching function, its empirical properties, and its applications.
-+ [Elsby, Michaels, and Ratner (2015)](https://doi.org/10.1257/jel.53.3.571) – This survey reviews the empirical properties of the Beveridge curve and possible theoretical foundations for it.
-
-###### Additional readings
 
 + [Barnichon (2010)](https://doi.org/10.1016/j.econlet.2010.08.029) – This paper measures the US job-vacancy rate since 1951 by combining the Conference Board's help-wanted advertising index (available since 1951) with the BLS measure of job vacancies (available since 2001). Critically, the Conference Board's index is adjusted to account
 for the shift from print job advertising to online job advertising in the 1990s.
@@ -82,6 +71,25 @@ for the shift from print job advertising to online job advertising in the 1990s.
 ###### Practice material
 
 + [Quiz on labor market facts](/v5.pdf)
+
+---
+
+## Matching function
+
+This section introduces the matching function—the main tool that we will use to model the labor market and unemployment. The matching function summarizes the complex process through which workers searching for jobs and firms searching for employees meet each other.
+
+###### Lecture videos
+
+10. [Matching function](https://youtu.be/sPZ8x6kYiQo)
+11. [Labor market tightness](https://youtu.be/TQ_fAN7rd6Q)
+
+###### Main readings
+
++ [Petrongolo and Pissarides (2001)](https://doi.org/10.1257/jel.39.2.390) – This survey reviews the theoretical foundations of the matching function, its empirical properties, and its applications.
++ [Elsby, Michaels, and Ratner (2015)](https://doi.org/10.1257/jel.53.3.571) – This survey reviews the empirical properties of the Beveridge curve and possible theoretical foundations for it.
+
+###### Practice material
+
 + [Quiz on matching function](/v6.pdf)
 + [Problem set on matching function](/v1.pdf)
 
@@ -112,10 +120,6 @@ This section introduces the matching model of the labor market. This is the mode
 28. [Finding labor market tightness in a matching model](https://youtu.be/b0aH6_5-OC4)
 29. [Graphical representation of the solution](https://youtu.be/wacK5_OY0bM)
 30. [Complete description of the solution](https://youtu.be/6B9zBCZo4xQ)
-
-###### Lecture notes
-
-+ [Matching model of the labor market](/v15.pdf)
 
 ###### Main readings
 
@@ -156,10 +160,6 @@ This section discusses the labor market institutions that determine wages, such 
 43. [Surplus of the worker](https://youtu.be/4vdGpzdaGLw)
 44. [Surplus sharing](https://youtu.be/E6_f8PNxb2I)
 45. [Properties of bargained wages](https://youtu.be/S0FSH6QeYy0)
-
-###### Lecture notes
-
-+ [Wage functions](/v16.pdf)
 
 ###### Main readings
 
@@ -202,10 +202,6 @@ This section discusses unemployment fluctuations in the matching model. We first
 59. [Fluctuations in labor market tightness with bargained wages](https://youtu.be/Uu8fD5jSmWU)
 60. [Value from unemployment](https://youtu.be/vXQl1PshZ_g)
 61. [Bargained wages cannot generate realistic fluctuations](https://youtu.be/TzCgNnz1sm8)
-
-###### Lecture notes
-
-+ [Unemployment fluctuations](/v17.pdf)
 
 ###### Main readings
 
@@ -256,10 +252,6 @@ Technically, the DMP model does not feature job rationing because its labor dema
 78. [Frictional and rationing unemployment over the business cycle](https://youtu.be/7O9wMwcABaI)
 79. [Frictional and rationing unemployment in a calibrated model](https://youtu.be/RZ1jK-S37sQ)
 
-###### Lecture notes
-
-+ [Frictional and rationing unemployment](/v18.pdf)
-
 ###### Main readings
 
 + [Michaillat (2012)](/1/) – This paper first establishes that the DMP model does not have job rationing and then develops a matching model with job rationing. The job-rationing model departs from the DMP model by assuming that the production has diminishing returns to labor instead of constant returns to labor, and that the real wage is given by a rigid wage norm instead of Nash bargaining. In that model unemployment can be decomposed into rationing and frictional components. In recessions, the rationing component is large while the frictional component is small.
@@ -304,10 +296,6 @@ The section finally shows that in the United States, the unemployment gap is gen
 94. [Sufficient-statistic formula for efficient labor market tightness](https://youtu.be/rhjjcmjl9Zg)
 95. [Implementing the sufficient-statistic formula](https://youtu.be/TpCK7AFmees)
 96. [Unemployment gap in the United States](https://youtu.be/ZQ7p0rVJqNM)
-
-###### Lecture notes
-
-+ [Efficient unemployment and unemployment gap](/v19.pdf)
 
 ###### Main readings
 
@@ -357,10 +345,6 @@ Over the business cycle, fluctuations in labor demand generate fluctuations in u
 117. [Multiplier in booms](https://youtu.be/zLmXUrbwXb8)
 118. [Optimal public employment](https://youtu.be/5VifSnhncrk)
 
-###### Lecture notes
-
-+ [Labor-demand policies](/v20.pdf)
-
 ###### Main readings
 
 + [Michaillat (2014)](/2/) – This paper establishes that in a matching model with job rationing, the public-employment multiplier is positive but less than one, and the multiplier is larger when the unemployment rate is higher. These predictions are consistent with a growing body of evidence from the United States and abroad.
@@ -409,10 +393,6 @@ In the United  States, unemployment insurance is more generous in bad times than
 136. [Effect of labor market tightness on welfare](https://youtu.be/611VRovPfuQ)
 137. [Effect of unemployment insurance on labor market tightness](https://youtu.be/u7jMNIc0ITQ)
 138. [Cyclicality of optimal unemployment insurance](https://youtu.be/M8xmJBzwIdo)
-
-###### Lecture notes
-
-+ [Unemployment insurance](/v21.pdf)
 
 ###### Main readings
 
