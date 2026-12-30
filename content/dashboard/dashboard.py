@@ -1,4 +1,5 @@
 import os
+from datetime import date
 import pandas as pd
 import time
 from fredapi import Fred
@@ -23,9 +24,30 @@ REPO_ROOT_DIR = os.path.abspath(os.path.join(SCRIPT_DIR, '..', '..'))
 OUTPUT_DIR_ABSOLUTE = os.path.join(REPO_ROOT_DIR, 'static', 'dashboard')
 print(f"Ensuring output directory exists: {OUTPUT_DIR_ABSOLUTE}")
 os.makedirs(OUTPUT_DIR_ABSOLUTE, exist_ok=True)
+UPDATED_PATH = os.path.join(OUTPUT_DIR_ABSOLUTE, "updated.txt")
 
 # Set shared x-axis start date
-DASHBOARD_X_MIN = pd.Timestamp("2005-01-01")
+DASHBOARD_X_MIN = pd.Timestamp("2006-01-01")
+
+# Snapshot published chart and CSV files so the update date changes only with real output changes
+def dashboard_output_snapshot():
+    snapshot = {}
+    for name in os.listdir(OUTPUT_DIR_ABSOLUTE):
+        if name.endswith((".html", ".csv")):
+            path = os.path.join(OUTPUT_DIR_ABSOLUTE, name)
+            with open(path, "rb") as handle:
+                snapshot[name] = handle.read()
+    return snapshot
+
+def update_dashboard_date_if_outputs_changed(before):
+    after = dashboard_output_snapshot()
+    if after != before:
+        today = date.today().isoformat()
+        with open(UPDATED_PATH, "w") as handle:
+            handle.write(today + "\n")
+        print(f"Dashboard outputs changed. Updated {UPDATED_PATH} to {today}.")
+    else:
+        print("Dashboard outputs unchanged. Leaving updated date as is.")
 
 # Convert USREC series into recession start/end intervals
 def get_recession_periods(rec_series):
@@ -407,6 +429,9 @@ p_exact = (m - 0.29) / (0.81 - 0.29)
 p_exact = p_exact.clip(lower=0, upper=1) * 100
 p = p_exact.round(1)
 
+# Record current outputs before rewriting charts and CSVs
+outputs_before = dashboard_output_snapshot()
+
 # Plot unemployment rate
 plot_and_save_series(
     series=u_rate,
@@ -525,5 +550,7 @@ plot_and_save_series(
     precision=1,
     title_precision=1
 )
+
+update_dashboard_date_if_outputs_changed(outputs_before)
 
 print("Script finished.")

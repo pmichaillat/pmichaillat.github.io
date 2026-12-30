@@ -1,7 +1,11 @@
 {{- $scratch := newScratch }}
 
 {{- $theDate := .Date }}
-{{- if or (not $theDate) $theDate.IsZero }}
+{{- if eq .RelPermalink "/dashboard/" }}
+  {{- with os.ReadFile "static/dashboard/updated.txt" }}
+    {{- $theDate = . | strings.TrimSpace | time.AsTime }}
+  {{- end }}
+{{- else if or (not $theDate) $theDate.IsZero }}
   {{- $theDate = .Lastmod }}
 {{- end }}
 
