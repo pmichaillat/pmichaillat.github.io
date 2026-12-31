@@ -7,7 +7,7 @@ aliases:
     - /t2.html
 author: Pascal Michaillat
 description: "This undergraduate course covers IS-LM model of business cycles, matching model of unemployment, inflation, and Malthusian and Solowian models of growth."
-summary: "This course introduces macroeconomic concepts such as GDP and covers the IS-LM model of business cycles, matching model of unemployment, Phillips curve, Malthusian model of growth, and Solowian model of growth."
+summary: "This course introduces macroeconomic concepts such as GDP, the IS-LM model of business cycles, the matching model of unemployment, models of inflation, the Malthusian model of growth, and the Solowian model of growth."
 cover:
     image: /y.png
     alt: "Comparative statics in the matching model of unemployment"

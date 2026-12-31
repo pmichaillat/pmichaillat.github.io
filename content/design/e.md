@@ -5,21 +5,21 @@ url: /e/
 aliases: 
     - /d3/
 author: Pascal Michaillat
-description: "These commands simplify mathematical writing with LaTeX while automatically respecting the rules of mathematical typography." 
-summary: "These commands simplify mathematical writing with LaTeX while automatically respecting the rules of mathematical typography." 
+description: "These commands simplify mathematical writing in LaTeX while automatically respecting the rules of mathematical typography." 
+summary: "These commands simplify mathematical writing in LaTeX while automatically respecting the rules of mathematical typography." 
 cover:
     image: /e.png
     alt: "Mathematical expressions produced with the commands"
 showToc: false
 disableAnchoredHeadings: false
 buttons:
-    - name: Code
+    - name: Commands
       url: https://github.com/pmichaillat/latex-math
 
 ---
 ---
 
-This collection of commands simplifies writing mathematical expressions with [LaTeX](https://www.latex-project.org) while automatically respecting the rules of mathematical typography. The commands were developed to write math in economics, but they might also be helpful to write math in other fields. 
+These commands simplify mathematical writing in [LaTeX](https://www.latex-project.org) while automatically respecting the rules of mathematical typography. The commands were developed to write math in economics, but they might also be helpful to write math in other fields. 
 
 ---
 
@@ -27,8 +27,8 @@ This collection of commands simplifies writing mathematical expressions with [La
 
 The commands introduce the following functionalities:
 
-+ Easily insert brackets (parentheses, square brackets, absolute values, and so on) that scale automatically
-+ Easily write functions and operators (exponential, log, expectation, probability, min, max, and so on) with brackets that scale automatically
++ Easily insert brackets that scale automatically (such as parentheses, square brackets, absolute values) 
++ Easily write functions and operators with brackets that scale automatically (such as exponential, logarithm, expectation, probability) 
 + Easily write partial and total derivatives and elasticities
 + Easily type statistical relations (iid variables, various limits)
 + Easily insert accents that scale automatically
@@ -162,8 +162,8 @@ The commands below are shortcuts to produce accents that scale automatically.
 | Overline  | `\ol{x}` |    $\overline{x}$    |
 | Overarrow | `\oa{x}` | $\overrightarrow{x}$ |
 | Underline | `\ul{x}` |   $\underline{x}$    |
-| Hat       | `\wh{x}` |    $\widehat{x}$     |
-| Tilde     | `\wt{x}` |   $\widetilde{x}$    |
+| Wide hat  | `\wh{x}` |    $\widehat{x}$     |
+| Wide tilde| `\wt{x}` |   $\widetilde{x}$    |
 
 ---
 
@@ -319,9 +319,9 @@ Finally, remaining one-letter macros are allocated to bold Roman letters---to be
 
 ## Command overrides
 
-The short one-letter macros are intended for math-heavy documents and prioritize fast math typing. But they override a small set of LaTeX text commands, which may create conflicts in text-heavy documents, especially with multilingual text workflows. In modern Unicode-first workflows, many users type accented characters and non-English letters directly from the keyboard (for example é, è, ê) instead of using LaTeX text macros. This reduces the practical risk of conflicts from overridden commands—but of course conflicts can still appear in legacy sources, bibliographic data, or documents that rely on accent commands.
+The short one-letter macros are intended for math-heavy documents and prioritize fast math typing. But they override a small set of LaTeX text commands, which may create conflicts in text-heavy documents, especially with multilingual text. In modern workflows, users generally type accented characters and non-English letters directly from the keyboard (for example é, è, ê) instead of using LaTeX text macros. This reduces the practical risk of conflicts from overridden commands—but of course conflicts can still appear in legacy sources or documents that rely on accent commands.
 
-Some accent commands no longer produce their usual text output: `\b` (underbar accent), `\c` (cedilla accent), `\d` (dot-under accent), `\H` (double-acute accent), `\i` (dotless i), `\k` (ogonek accent), `\r` (ring accent), `\t` (tie-after accent), `\u` (breve accent), and `\v` (caron accent).  A few non-English letters are also overridden: `\l` (Polish letter ł), `\L` (Polish letter Ł), `\o` (Scandinavian letter ø), `\O` (Scandinavian letter Ø), and `\oe` (ligature œ). Finally, some text symbols are overridden: `\P` (paragraph sign ¶) and `\S` (section sign §).
+Some accent commands no longer produce their usual text output: `\b` (underbar accent), `\c` (cedilla accent), `\d` (dot-under accent), `\H` (double-acute accent), `\i` (dotless i), `\k` (ogonek accent), `\r` (ring accent), `\t` (tie-after accent), `\u` (breve accent), and `\v` (caron accent).  A few non-English letters are also overridden: `\l` (Polish letter ł), `\L` (Polish letter Ł), `\o` (Scandinavian letter ø), `\O` (Scandinavian letter Ø), and `\oe` (ligature œ). Some text symbols are also overridden: `\P` (paragraph sign ¶) and `\S` (section sign §).
 
 If your document needs these text symbols and accents in their original meaning, please rename these macros in the style file.
 
@@ -335,7 +335,7 @@ Several standard math operators are also extended with optional argument syntax 
 
 ## Code snippets
 
-The LaTeX commands are collected in a [LaTeX style file](https://github.com/pmichaillat/latex-math/blob/main/math.sty). This section shows how some of the most commonly used commands are defined. Some of the definitions require specific packages (`xparse`, `amsmath`, `amssymb`, and so on), which are loaded in the style file.
+This section shows how some of the most commonly used commands are defined. Some of the definitions require specific packages (`xparse`, `amsmath`, `amssymb`, and so on), which are loaded in the command file.
 
 For instance, the commands for parentheses are defined as follows:
 
