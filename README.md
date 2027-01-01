@@ -1,4 +1,4 @@
-# pascalmichaillat.org - Source Code and Content
+# pascalmichaillat.org: Source Code and Content
 
 This repository contains the source code and content for Pascal Michaillat's website at https://pascalmichaillat.org. 
 
